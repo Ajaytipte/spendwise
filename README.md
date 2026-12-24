@@ -22,6 +22,25 @@ SpendWise is a simple personal finance and expense tracker web app. It helps you
 
 ---
 
+## Screenshots
+
+### Sign In & Demo Access
+![SpendWise Login](docs/screenshots/login.png)
+
+### Dashboard Overview
+![SpendWise Dashboard](docs/screenshots/dashboard.png)
+
+### Interactive Visual Analytics
+![SpendWise Visual Analytics](docs/screenshots/analytics.png)
+
+### Transactions Ledger & Filters
+![SpendWise Transactions](docs/screenshots/transactions.png)
+
+### Add / Edit Transaction
+![SpendWise Add Transaction](docs/screenshots/add-transaction.png)
+
+---
+
 ## How to Run Locally
 
 1. **Install Node.js** (version 20 or newer).
